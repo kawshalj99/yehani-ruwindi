@@ -1,0 +1,1 @@
+Place images you want to publish in this folder. See README.md for instructions.\n

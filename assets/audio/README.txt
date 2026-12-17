@@ -1,0 +1,1 @@
+Optional folder for audio files if you decide to add music or sound effects later.\n
